@@ -6,10 +6,10 @@ Details: WORKEED ON THE SCR FILE
 Date: 20th December 2026
 
 
-Name: 
-Part done: 
-Details: 
-Date:
+Name: Muwonge Kennedy
+Part done: Actual code 
+Details: Added the pseudocode for the project
+Date:26th, December, 2026
 
 
 Name: 
