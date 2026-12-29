@@ -1,6 +1,6 @@
 Name: KAMUGISHA AMON VU-BSF-2607-0374-DAY
 Role: Group leader
 Part done: CREATED THE REPOSITORY ADDED CONTRIBUTERS AND MANAGED THE REPOSITORY
-Details: Continued to manage the repository, fix minor issues and mistakes done
+Details: Added the design decisions and Continued to manage the repository, fix minor issues and mistakes done
 Date: 20th December 2026
 

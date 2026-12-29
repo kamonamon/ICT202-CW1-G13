@@ -1,0 +1,51 @@
+====================================================================
+INPUT-PROCESS-OUTPUT (IPO) TABLE & RULES
+Case 3, Version C: Boda-Boda Fare Calculator
+Client: The Chairperson of a Boda-Boda Stage (Group 13)
+====================================================================
+
+1. INPUT-PROCESS-OUTPUT (IPO) TABLE
+
+INPUT:
+- Distance in km (whole number, 1 to 60)
+- Large luggage choice (1 = Yes, 0 = No)
+- Payment slip / receipt number (extension)
+- Stage name (extension)
+
+PROCESS:
+1. Validate distance (whole number, 1 <= distance <= 60).
+2. Validate large luggage choice (whole number, 0 or 1).
+3. If either input is invalid, display error message and stop
+   without printing a slip.
+4. Calculate distance_charge = distance * RATE_PER_KM.
+5. Apply minimum fare:
+   If distance_charge < MINIMUM_FARE then trip_fare = MINIMUM_FARE
+   Else trip_fare = distance_charge.
+6. Calculate luggage fee:
+   If large_luggage == 1 then luggage_fee = LUGGAGE_FEE
+   Else luggage_fee = 0.
+7. Calculate total_fare = trip_fare + luggage_fee.
+
+OUTPUT:
+- Valid input: Payment slip showing stage name, receipt number,
+  distance (km), distance charge (UGX), trip fare after minimum
+  (UGX), luggage fee (UGX), and total fare (UGX).
+- Invalid input: Clear error message only, no slip printed.
+
+2. CONSTANTS
+
+- RATE_PER_KM  = UGX 600
+- MINIMUM_FARE = UGX 3000
+- LUGGAGE_FEE  = UGX 1500
+- MIN_DISTANCE = 1 km
+- MAX_DISTANCE = 60 km
+
+3. QUICK TEST CASES
+Distance	Luggage	Working	Expected Result
+3	0	3 x 600 = 1800 (< 3000 min)	 UGX 3000
+10	1	 6000 + 1500	UGX 7500
+60	0	 60 x 600	UGX 36000
+61	0	Out of range (> 60)	Rejected
+5.5	1	 Not a whole number	Rejected
+10	2	Luggage not 0 or 1	Rejected
+
