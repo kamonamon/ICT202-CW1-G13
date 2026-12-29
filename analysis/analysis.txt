@@ -1,1 +1,27 @@
-Here we include everything we r to add in the project
+SUMMARY OF CASE 3 VERSION C.
+•	CLIENT: Boda-Boda stage chairperson.
+
+PROBLEM ANALYSIS.
+The boda-boda stage chairperson needs a simple program that calculates the correct passenger fare using the distance travelled , a minimum fare and an extra charge for luggage.
+PROLEM DEFINITION.
+The program accepts the trip distance in kilometres and whether the passenger Hs large luggage. It validates both inputs, calculates the fare and displays a payment slip only when the inputs are valid .
+
+OBJECTED TO.
+1.	Accept distance from 1 to 60km.
+2.	Accept luggage choice as 1 for yes or 0 for no
+3.	Apply the minimum fare of UGX 3000.
+4.	Add UGX 1500  for large luggage.
+5.	Reject invalid inputs without displaying a slip.
+INPUTS AND VALIDATION.
+Distance must be a whole from 1 to -60 km. Large luggage must be 1 or 0. Reject letters, fractional values , distance outside the range range and  any luggage value other than 0 or 1.
+CONSTANTS .
+Rate per kilometre  =UGX 600.
+Minimum fare =UGX 3000
+Luggage fee=UGX 1500.
+ PROCESSING.
+Distance charge =distance X 600
+Trip fare = the greater of distance charge and 3000.
+Luggage fee=1500 if luggage; otherwise 0.
+TOTAL FARE =TRIP FARE +LUGGAGE FEE.
+
+
