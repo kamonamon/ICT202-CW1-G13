@@ -1,0 +1,32 @@
+IPO TABLE
+Boda-Boda Fare Calculator.
+INPUT	PROCESS	OUTPUT
+Payment slip number
+Stage name
+Customer name
+Destination
+Distance ( km)
+Luggage choice ( 1= yes, 0 =no )
+Amount paid
+	Receive and validate slip number 
+Record stage details
+Record customer details
+Record destination
+ Validate distance ( 1-60 km)
+Validate luggage choice
+Calculate distance charge ( distance * 600 )
+Compare charge with the minimum fare of UGX 3000
+Add UGX 1500 if the luggage is selected
+Calculate total fare
+Calculate change ( amount paid – total fare)	Payment slip number
+Stage name
+Customer name
+Destination
+Distance travelled
+Luggage status
+Distance charge 
+Trip fare
+Total fare
+Payment status
+Customer’s change
+
