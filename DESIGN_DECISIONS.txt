@@ -1,0 +1,47 @@
+====================================================================
+DESIGN DECISION LOG - GROUP 13 (CASE 3, VERSION C)
+Boda-Boda Fare Calculator
+====================================================================
+
+Decision 1: How to store money amounts and distances.
+We chose: int, in whole shillings (UGX) and whole kilometres
+We also considered: float or double
+Why: UGX has no cents in everyday boda-boda fares, and the rules
+require distance to be a whole number from 1 to 60 km. Using int
+avoids floating-point rounding errors on the printed slip.
+
+Decision 2: How to store pricing rates and limits
+We chose: Named #define constants (RATE_PER_KM, MINIMUM_FARE,
+LUGGAGE_FEE, MIN_DISTANCE, MAX_DISTANCE)
+We also considered: Hard-coding raw numbers like 600, 3000, and 1500
+inside calculations
+Why: Named constants make the code easier to read and allow the
+chairperson or developers to update rates in one place at the top
+of the file if tariffs change later.
+
+Decision 3: How to validate user input safely
+We chose: Checking scanf() return value != 1 AND checking range
+(distance < 1 || distance > 60, and luggage != 0 && luggage != 1)
+We also considered: Reading input directly and only checking range
+Why: If a passenger or operator accidentally types a letter or
+decimal, scanf() fails without storing a valid integer. Checking
+the return value prevents crashes or wrong calculations and prints
+a clear rejection message without issuing a slip.
+
+Decision 4: How to apply the minimum fare and luggage fee
+We chose: Separate if / else statements for minimum fare and
+luggage fee
+We also considered: A single switch statement or nested if blocks
+Why: Minimum fare is a range comparison (distance_charge < 3000)
+and luggage fee is a binary choice (0 or 1). Separate if / else
+statements are clean, easy to trace against the flowchart, and
+keep each business rule independent.
+
+Decision 5: Adding Receipt Number and Stage Name extensions
+We chose: Printing a formatted receipt number and stage name on
+every valid payment slip
+We also considered: Printing only the bare fare amounts
+Why: The boda-boda stage chairperson needs proper identification on
+each slip for daily accountability, tracking, and resolving any
+fare disputes without complicating the core calculation.
+
