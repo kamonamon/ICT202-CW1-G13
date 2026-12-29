@@ -18,11 +18,6 @@ Commit ID:  <paste 40-character ID from: git rev-parse cw1-final>
 
 ###### Client:         The chairperson of a boda-boda stage
 
-###### Deadline:       Monday 28 December 2026, 11:59 pm (EAT)
-
-
-
-
 
 1. ##### &#x20;GROUP MEMBERS AND ROLES
 
