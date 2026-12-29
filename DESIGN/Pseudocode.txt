@@ -1,0 +1,53 @@
+====================================================================
+PSEUDOCODE: BODA-BODA FARE CALCULATOR
+Case 3, Version C | Group 13
+====================================================================
+
+START
+    SET RATE_PER_KM  = 600
+    SET MINIMUM_FARE = 3000
+    SET LUGGAGE_FEE  = 1500
+
+    OUTPUT "Boda-Boda Fare Calculator"
+    OUTPUT "Client: Boda-Boda Stage Chairperson | Stage: <Stage Name>"
+    OUTPUT "Group 13 - Case 3, Version C"
+
+    INPUT distance (whole number in km, 1 to 60)
+    IF distance is NOT a whole number OR distance < 1 OR distance > 60 THEN
+        OUTPUT "Rejected: Distance must be a whole number from 1 to 60 km. No slip is printed."
+        END
+    END IF
+
+    INPUT large_luggage (1 = yes, 0 = no)
+    IF large_luggage is NOT a whole number OR (large_luggage != 0 AND large_luggage != 1) THEN
+        OUTPUT "Rejected: Large luggage must be 1 or 0. No slip is printed."
+        END
+    END IF
+
+    distance_charge = distance * RATE_PER_KM
+
+    IF distance_charge < MINIMUM_FARE THEN
+        trip_fare = MINIMUM_FARE
+    ELSE
+        trip_fare = distance_charge
+    END IF
+
+    IF large_luggage == 1 THEN
+        luggage_fee = LUGGAGE_FEE
+    ELSE
+        luggage_fee = 0
+    END IF
+
+    total_fare = trip_fare + luggage_fee
+
+    OUTPUT "========== BODA-BODA FARE SLIP =========="
+    OUTPUT "Stage Name:            <Stage Name>"
+    OUTPUT "Receipt No:            BB-1301"
+    OUTPUT "Distance:              ", distance, " km"
+    OUTPUT "Distance charge:       UGX ", distance_charge
+    OUTPUT "Trip fare (after min): UGX ", trip_fare
+    OUTPUT "Luggage fee:           UGX ", luggage_fee
+    OUTPUT "TOTAL FARE:            UGX ", total_fare
+    OUTPUT "========================================="
+END
+
