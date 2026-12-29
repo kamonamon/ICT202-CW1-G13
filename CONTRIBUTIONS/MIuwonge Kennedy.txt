@@ -1,0 +1,5 @@
+NAME: Muwonge Kennedy VU-BSF-2607-1594-DAY
+Role: coder
+Part done: Flowchart
+Details: Added a flowchart for the project
+Date: 28th, December, 2026
