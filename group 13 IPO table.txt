@@ -1,0 +1,13 @@
+Boda-boda fare calculator: IPO table 
+IPO table
+The program turns distance and a luggage answer into a fare slip.
+Input	Process	Output
+distance (whole km, 1 to 60)	Check the entry is a number from 1 to 60; if not, reject and stop	Rejection message (invalid distance)
+large_luggage (1 = yes, 0 = no)	Check the entry is 0 or 1; if not, reject and stop	Rejection message (invalid luggage answer)
+	distance_charge = distance * 600	Distance charge (UGX)
+	trip_fare = 3000 if distance_charge < 3000, else distance_charge	Trip fare after minimum (UGX)
+	luggage_fee = 1500 if large_luggage == 1, else 0	Luggage fee (UGX)
+	total_fare = trip_fare + luggage_fee	Total fare (UGX)
+	Print the payment slip	Stage name, receipt number BB-1301, distance, charges, total
+Constants: RATE_PER_KM 600, MINIMUM_FARE 3000, LUGGAGE_FEE 1500, MIN_DISTANCE 1, MAX_DISTANCE 60, STAGE_NAME “Wakiso Central Boda-Boda Stage”, RECEIPT_NO “BB-1301”.
+
