@@ -1,0 +1,5 @@
+NAME: SSALI VICTOR VU-2607-0925-DAY
+Role: IPO table
+Part done: Made an IPO table
+Details: Added an IPO for the project
+Date: 29th, December, 2026
