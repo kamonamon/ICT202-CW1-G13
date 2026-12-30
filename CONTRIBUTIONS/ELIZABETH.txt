@@ -1,0 +1,5 @@
+Name: TUMUKUNDE ELIZABETH VU-BSF-2607-5071-DAY
+Role: Problem Analyst
+Part done : Analyzedthe problem and did row 1 individual test
+Details : Identified the problem, its causes and effects and uploaded row 1-tumukunde.png
+Date :29th December 2026
