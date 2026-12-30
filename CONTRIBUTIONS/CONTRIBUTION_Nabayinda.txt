@@ -1,0 +1,20 @@
+Name:
+Nabayinda Michelle
+
+Reg. number:
+[Enter your full registration number]
+
+Role:
+Tester and Documenter
+
+Group:
+13 (Day cohort)
+
+Case:
+3, Version C – Boda-Boda Fare Calculator
+
+What I produced:
+- Reviewed the supplied C program against the Case 3, Version C rules and expected test data.
+- Identified my personal test row as Row 2 because the last digit of my registration number is 2.
+- Ran the personal test and captured its result as row2_Nabayinda.png. 
+- Contributed to reviewing the design decisions. 
