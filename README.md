@@ -8,11 +8,7 @@ Repository: https://github.com/kamonamon/ICT202-CW1-G13.git
 
 Final tag:  cw1-final
 
-<<<<<<< HEAD
-Commit ID: 7b02f7d3d45011abe4dfe0bc53bb8c51aaba1f7d
-=======
-Commit ID:  7b02f7d3d45011abe4dfe0bc53bb8c51aaba1f7d
->>>>>>> b073b2f3237c82e7354e46acbdd98fb536218906
+Commit ID:  e456c34fa82801409a3d17741c4f3f0fdaa575d1
 
 
 
